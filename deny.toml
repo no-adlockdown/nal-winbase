@@ -1,0 +1,5 @@
+[advisories]
+[bans]
+multiple-versions = "warn"
+[sources]
+unknown-registry = "deny"
